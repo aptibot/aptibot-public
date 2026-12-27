@@ -6,7 +6,7 @@ Free tools, skills and examples from our YouTube builds. Learn how we build usef
 
 | Episode | Resource |
 |---|---|
-| [02 — How to Make Product Demo Videos with AI](https://youtu.be/RaCKZ0rlKO4) | [Screen recording to demo skill v1.0.0](https://github.com/aptibot/aptibot-public/releases/tag/screen-recording-to-demo-v1.0.0) |
+| [02 — How to Make Product Demo Videos with AI](https://youtu.be/uQe7YqB3SyI) | [Screen recording to demo skill v1.0.0](https://github.com/aptibot/aptibot-public/releases/tag/screen-recording-to-demo-v1.0.0) |
 
 The release ZIP contains the install guide, complete skill source, example plan and tests. Tested on Linux. The original code and documentation in that ZIP are MIT-licensed; no third-party footage or binaries are included.
 
